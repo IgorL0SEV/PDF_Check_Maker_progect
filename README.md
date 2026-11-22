@@ -55,6 +55,7 @@ PDF_Check_Maker_progect/
 ├── SAMOPROVERKA.md               # вопросы и ответы
 ├── OFFER.md                       # оффер для фриланс-биржи
 ├── SUBMISSION.md                  # карточка сдачи
+├── PROMPT.md                      # зафиксированный промпт проекта
 ├── .github/workflows/tests.yml    # CI-проверка WeasyPrint на Ubuntu
 ├── reference/
 │   └── pdf-generation.md         # справочник по HTML→PDF
@@ -317,9 +318,10 @@ python -m unittest discover -s tests -v
 | Автооткрытие PDF | `open_pdf()`; в проверках использовался `--no-open` |
 | Понятные ошибки без трейсбеков | `DataError`, `PDFGenerationError`, обработка в `main()` |
 | Тесты | `tests/test_pdf_generator.py`, 35 тестов |
-| Документация | `README.md`, `CONSPECT.md`, `PLAN.md`, `SAMOPROVERKA.md`, `reference/` |
+| Документация | `README.md`, `CONSPECT.md`, `PLAN.md`, `SAMOPROVERKA.md`, `PROMPT.md`, `reference/` |
 | Ссылка на GitHub | https://github.com/IgorL0SEV/PDF_Check_Maker_progect |
 | Оффер для сдачи | `OFFER.md` — 4 предложения для карточки услуги |
+| Промпт для сдачи | `PROMPT.md` — задача, рабочий промпт, уточнения и проверка |
 | Статус PDF-движка | `SUBMISSION.md`: локально xhtml2pdf, WeasyPrint проверен в CI на Ubuntu |
 
 Скриншоты интерфейса и готового PDF делает пользователь: в репозиторий они
@@ -360,5 +362,6 @@ python -m unittest discover -s tests -v
 - `SAMOPROVERKA.md` — 17 вопросов для самопроверки с ответами.
 - `OFFER.md` — оффер для фриланс-биржи.
 - `SUBMISSION.md` — карточка сдачи с фактическим статусом PDF-движка.
+- `PROMPT.md` — зафиксированный промпт проекта и критерии приёмки.
 - `reference/pdf-generation.md` — справочник по HTML, Jinja2, CSV/JSON,
   WeasyPrint, xhtml2pdf, шрифтам и типичным ошибкам.

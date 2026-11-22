@@ -11,7 +11,8 @@ https://github.com/IgorL0SEV/PDF_Check_Maker_progect
 - `data/invoices.csv`, `data/orders.json` — тестовые данные;
 - `assets/DejaVuSans.ttf` — шрифт с кириллицей;
 - `README.md`, `CONSPECT.md`, `PLAN.md`, `SAMOPROVERKA.md`, `reference/`;
-- `OFFER.md` — оффер для фриланс-биржи.
+- `OFFER.md` — оффер для фриланс-биржи;
+- `PROMPT.md` — зафиксированный промпт проекта.
 
 ## Статус PDF-движков
 
