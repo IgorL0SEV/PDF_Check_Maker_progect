@@ -3,4 +3,5 @@ __pycache__/
 *.pyc
 output/*.pdf
 output/*.png
+output/*.html
 .env
