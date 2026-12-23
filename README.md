@@ -1,4 +1,4 @@
-# PDF-чек-мейкер — курсовой проект (VPa06)
+# PDF-чек-мейкер
 
 [![tests](https://github.com/IgorL0SEV/PDF_Check_Maker_progect/actions/workflows/tests.yml/badge.svg)](https://github.com/IgorL0SEV/PDF_Check_Maker_progect/actions/workflows/tests.yml)
 
