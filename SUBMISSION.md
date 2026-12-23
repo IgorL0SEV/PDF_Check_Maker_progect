@@ -1,5 +1,7 @@
 # Карточка сдачи VPa06
 
+Обновлено: 2026-12-24.
+
 ## Ссылка на проект
 
 https://github.com/IgorL0SEV/PDF_Check_Maker_progect
@@ -9,10 +11,15 @@ https://github.com/IgorL0SEV/PDF_Check_Maker_progect
 - `pdf_generator.py` — CLI-генератор PDF;
 - `templates/invoice.html` — HTML-шаблон с плейсхолдерами;
 - `data/invoices.csv`, `data/orders.json` — тестовые данные;
+- `pyproject.toml` — pip-пакет `pdf-check-maker` (установка `pip install -e`, консольная команда `pdf-check-maker`); гайд для встраивания в другие проекты — `reference/embedding.md`;
 - `assets/DejaVuSans.ttf` — шрифт с кириллицей;
-- `README.md`, `CONSPECT.md`, `PLAN.md`, `SAMOPROVERKA.md`, `reference/`;
+- `README.md`, `CONSPECT.md` («Аннотация по проекту»), `PLAN.md`, `SAMOPROVERKA.md`, `reference/`;
 - `OFFER.md` — оффер для фриланс-биржи;
 - `PROMPT.md` — зафиксированный промпт проекта.
+
+## Автотесты
+
+39 тестов (`tests/`, unittest), последний прогон без ошибок, GitHub Actions badge в README.
 
 ## Статус PDF-движков
 
