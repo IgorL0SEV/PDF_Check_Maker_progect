@@ -1,6 +1,9 @@
 venv/
 __pycache__/
 *.pyc
+*.egg-info/
+build/
+dist/
 output/*.pdf
 output/*.png
 output/*.html

@@ -46,6 +46,7 @@ CLI-приложение на Python: читает счета из CSV или JS
 ```text
 PDF_Check_Maker_progect/
 ├── pdf_generator.py              # загрузка данных, Jinja2, PDF, CLI
+├── pyproject.toml                # упаковка pip (PEP 621), консольный скрипт
 ├── requirements.txt              # Jinja2, weasyprint, xhtml2pdf
 ├── run.cmd                       # venv + зависимости + запуск
 ├── .gitignore
@@ -58,7 +59,8 @@ PDF_Check_Maker_progect/
 ├── PROMPT.md                      # зафиксированный промпт проекта
 ├── .github/workflows/tests.yml    # CI-проверка WeasyPrint на Ubuntu
 ├── reference/
-│   └── pdf-generation.md         # справочник по HTML→PDF
+│   ├── pdf-generation.md         # справочник по HTML→PDF
+│   └── embedding.md              # гайд встраивания в другие проекты
 ├── assets/
 │   ├── DejaVuSans.ttf            # шрифт с кириллицей
 │   └── LICENSE-DejaVu.txt        # лицензия шрифта
@@ -333,6 +335,19 @@ python -m unittest discover -s tests -v
 кому полезно и какое преимущество даёт автоматизация. Текст можно приложить
 комментарием к сдаче или использовать как основу карточки услуги.
 
+## Встраивание в другие проекты
+
+Проект можно использовать как компонент: пакет `pdf-check-maker`
+(`pyproject.toml`, PEP 621) устанавливается через
+`pip install -e <путь к проекту>`, после чего из любого Python-кода
+доступны `Invoice`, `InvoiceItem`, `generate_invoice` и остальное API —
+PDF создаётся из собственного объекта счёта без копирования
+`pdf_generator.py`. Шаблоны, шрифт и данные при этом остаются в
+проекте-владельце, в wheel они не пакуются.
+
+Проверенный пример, таблица публичного API и примечания про пути
+шаблонов и PDF-движки — в `reference/embedding.md`.
+
 ## Ограничения проекта
 
 - Локально на Windows без GTK3 фактический движок — xhtml2pdf; WeasyPrint
@@ -365,3 +380,5 @@ python -m unittest discover -s tests -v
 - `PROMPT.md` — зафиксированный промпт проекта и критерии приёмки.
 - `reference/pdf-generation.md` — справочник по HTML, Jinja2, CSV/JSON,
   WeasyPrint, xhtml2pdf, шрифтам и типичным ошибкам.
+- `reference/embedding.md` — гайд встраивания генератора в другие
+  проекты: установка пакета, проверенный пример, публичное API.
